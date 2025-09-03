@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "later"],
+      "responses": ["Goodbye! Have a great day!", "See you later!"]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["order", "my order", "track order", "status of my order", "where is my order", "track my parcel", "package delivery"],
+      "responses": ["Please provide your order ID so I can check the status.", "Can you share your order number?"]
+    },
+    {
+      "tag": "payment_issue",
+      "patterns": ["payment failed", "cannot pay", "transaction error", "card not working", "problem with payment"],
+      "responses": ["Please check your card details or try a different payment method.", "We are experiencing payment issues. Please try again later."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thx", "much appreciated"],
+      "responses": ["You're welcome!", "Happy to help!"]
+    }
+  ]
+}
